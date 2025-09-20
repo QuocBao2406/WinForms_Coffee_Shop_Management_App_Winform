@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+packages/
+*.nupkg
+*.rar
+*.zip
+*.dll
+*.exe
